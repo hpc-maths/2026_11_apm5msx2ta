@@ -19,6 +19,13 @@ project:
         - file: content/cours01/cours01.md
           children:
             - file: content/cours01/float.ipynb
+        - file: content/cours02/cours02.md
+          children:
+            - file: content/cours02/examples.ipynb
+            - file: content/cours02/explosion.ipynb
+            - file: content/cours02/systemes_conservatifs.ipynb
+            - file: content/cours02/adaptative_method.ipynb
+            - file: content/cours02/tp01_curtiss.ipynb
 
 site:
   # Version du thème figée : "book-theme" prend toujours la dernière version, qui peut
