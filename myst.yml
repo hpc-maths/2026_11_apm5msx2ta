@@ -26,6 +26,17 @@ project:
             - file: content/cours02/systemes_conservatifs.ipynb
             - file: content/cours02/adaptative_method.ipynb
             - file: content/cours02/tp01_curtiss.ipynb
+        - file: content/cours03/cours03.md
+          children:
+            - file: content/cours03/stability.ipynb
+            - file: content/cours03/curtiss_rk.ipynb
+            - file: content/cours03/explosion_rk.ipynb
+            # - file: content/cours03/heat_edp.ipynb
+            - file: content/cours03/forward_stability.ipynb
+            - file: content/cours03/tp01_brusselator.ipynb
+            - file: content/cours03/tp01_oregonator.ipynb
+
+
 
 site:
   # Version du thème figée : "book-theme" prend toujours la dernière version, qui peut
