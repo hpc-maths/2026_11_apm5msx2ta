@@ -35,8 +35,13 @@ project:
             - file: content/cours03/forward_stability.ipynb
             - file: content/cours03/tp01_brusselator.ipynb
             - file: content/cours03/tp01_oregonator.ipynb
-
-
+        - file: content/cours04/cours04.md
+          children:
+            - file: content/cours04/laplacian_ev.ipynb
+            - file: content/cours04/heat_edp.ipynb
+            - file: content/cours04/rock2.ipynb
+            - file: content/cours04/tp01_heat.ipynb
+            - file: content/cours04/tp01_nagumo.ipynb
 
 site:
   # Version du thème figée : "book-theme" prend toujours la dernière version, qui peut
