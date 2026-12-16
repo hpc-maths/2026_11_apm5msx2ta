@@ -1,4 +1,4 @@
-# Cours 4 - Méthodes numériques avancées pour les problèmes raides.
+# Cours 4 - Méthodes numériques avancées pour les problèmes raides
 
 
 - {download}`Méthodes numériques avancées pour les problèmes raides<./presAPM5MSX2TA_Cours4_20262027.pdf>`
